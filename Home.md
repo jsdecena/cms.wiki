@@ -16,3 +16,17 @@
 ##### URL: `/admin`
 
 ![Dashboard Screen](http://i.imgur.com/1ZWJ0MA.png)
+
+<hr>
+
+### Home - Web version
+##### URL: `/blog`
+
+![Web Screen](http://i.imgur.com/j8wiaV6.png)
+
+<hr>
+
+### Home - Mobile version (responsive)
+##### URL: `/blog`
+
+![Mobile Screen](http://i.imgur.com/VbBi53G.png)
