@@ -13,4 +13,6 @@
 <hr>
 
 ### Dashboard
+##### URL: `/admin`
+
 ![Dashboard Screen](http://i.imgur.com/1ZWJ0MA.png)
