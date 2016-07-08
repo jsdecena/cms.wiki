@@ -2,6 +2,7 @@
 ##### This CMS is a basic bootstrap application to make your web development up and running almost instantly. It includes basic User Authentication, User, Page, Post and Category CRUD. 
 
 ##### Thanks to [ADMIN LTE](https://almsaeedstudio.com/preview) for the awesome dashboard look!
+##### Thanks to [StartBootstrap](http://blackrockdigital.github.io/startbootstrap-blog-post/) for the minimalist front end look.
 
 ### Login
 
