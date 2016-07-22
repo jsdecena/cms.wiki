@@ -31,3 +31,6 @@
 ##### URL: `/blog`
 
 ![Mobile Screen](http://i.imgur.com/VbBi53G.png)
+
+Check out our [FAQ](https://github.com/jsdecena/cms/wiki/FAQ) on how to customise your CMS!
+
